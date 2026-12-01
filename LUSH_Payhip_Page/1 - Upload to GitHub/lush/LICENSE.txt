@@ -1,0 +1,44 @@
+LUSH  -  FREE LICENCE (no selling, no modifications)
+by Virtualizer  -  licence version 1.1
+========================================================================
+
+LUSH (the plugin, its presets, skin artwork and documentation) is
+copyright (c) 2026 Virtualizer. LUSH is free, and offered by Virtualizer at
+https://virtualizerdigital.com
+By installing, using or sharing LUSH you agree to this licence.
+
+1. WHAT YOU MAY DO, FREE OF CHARGE
+   a. Download, install and use LUSH on any number of devices, for any purpose.
+   b. Share exact, unmodified copies of an official LUSH release as offered by
+      Virtualizer at virtualizerdigital.com, as long as nothing is charged for
+      it and this licence goes with it. Linking to virtualizerdigital.com is
+      always welcome and the best way to share LUSH.
+
+2. YOUR MUSIC IS YOURS
+   You may use LUSH, royalty-free, to process music you make and release,
+   including commercial releases, film, games and broadcast. No credit is
+   required (but always appreciated).
+
+3. WHAT YOU MAY NOT DO
+   a. Sell LUSH or charge for it in any form: no selling copies, no bundling it
+      with a paid product, no paywall, subscription or paid download.
+   b. Modify LUSH, or share any modified version or part of it (plugin files,
+      presets, artwork or documentation).
+   c. Reverse engineer, decompile or disassemble LUSH, except where the law
+      allows this regardless of this licence.
+   d. Remove or change the copyright notices or this licence.
+
+4. NO WARRANTY
+   LUSH is provided "as is", without warranty of any kind. Virtualizer is not
+   liable for any loss of data, damage or other loss arising from its use.
+   Third-party plugins are not supported by inMusic / Akai; save your work often.
+
+5. ENDING
+   This licence ends automatically for anyone who breaks its terms. They must
+   then delete all copies of LUSH.
+
+Downloads, updates, support and permission requests:
+Virtualizer  -  https://virtualizerdigital.com
+
+Akai and MPC are trademarks of inMusic Brands, Inc., named only to describe
+compatibility. Virtualizer is not affiliated with inMusic Brands, Inc.
